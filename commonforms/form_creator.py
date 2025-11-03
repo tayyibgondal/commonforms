@@ -8,7 +8,7 @@ from pypdf.generic import (
     DictionaryObject,
 )
 
-from commonforms.utils import BoundingBox
+from commonforms.commonforms.utils import BoundingBox
 
 
 def rect_for(bounding_box: BoundingBox, page) -> ArrayObject:

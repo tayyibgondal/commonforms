@@ -1,8 +1,8 @@
-from commonforms.inference import prepare_form
+from commonforms.commonforms.inference import prepare_form
 
 
 def main():
-    from commonforms.__main__ import main as cli_main
+    from commonforms.commonforms.__main__ import main as cli_main
 
     cli_main()
 

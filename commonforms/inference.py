@@ -3,9 +3,9 @@ from ultralytics import YOLO
 from pathlib import Path
 from huggingface_hub import hf_hub_download
 
-from commonforms.utils import BoundingBox, Page, Widget
-from commonforms.form_creator import PyPdfFormCreator
-from commonforms.exceptions import EncryptedPdfError
+from commonforms.commonforms.utils import BoundingBox, Page, Widget
+from commonforms.commonforms.form_creator import PyPdfFormCreator
+from commonforms.commonforms.exceptions import EncryptedPdfError
 
 import formalpdf
 import pypdfium2

@@ -1,4 +1,4 @@
-from commonforms.inference import prepare_form
+from commonforms.commonforms.inference import prepare_form
 from argparse import ArgumentParser
 from pathlib import Path
 
